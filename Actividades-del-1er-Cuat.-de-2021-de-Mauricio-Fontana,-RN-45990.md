@@ -1,7 +1,7 @@
 # Actividades del Primer Cuatrimestre de 2021 de Mauricio Fontana, Rº Nº 45.990
 ## [20210305V1348-1356,2026-2031-(13')-Inscripción](20210305V1348-1356,2026-2031-(13')-Inscripción)
 ## [20210305V2152,2314-2343-(29')-Becas-(fallido)](20210305V2152,2314-2343-(29')-Becas-(fallido))
-## [20210422J1253-1304,1953-(11')-Wifi](20210422J1253-1304,1953 (11') Wifi)
+## [20210422J1253-1304,1953-(11')-Wifi](20210422J1253-1304,1953-(11')-Wifi)
 ## [20210422J1312-1356-(44')-Primeros-pasos-por-campus-virtual](20210422J1312-1356-(44')-Primeros-pasos-por-campus-virtual)
 ## [20210422J1657-1701-(4')-Averiguación-de-estado-académico](20210422J1657-1701-(4')-Averiguación-de-estado-académico)
 ## [20210422J1713-1812-(59')-Instalación-de-Git](20210422J1713-1812-(59')-Instalación-de-Git)
@@ -25,7 +25,7 @@
 ## [20210428X1225-1242-(17')-Instalación-de-betca-tpv-(innecesario-y-erróneo)](20210428X1225-1242-(17')-Instalación-de-betca-tpv-(innecesario-y-erróneo))
 ## [20210428X1252-1258-(6')-Instalación-de-betca-spring](20210428X1252-1258-(6')-Instalación-de-betca-spring)
 ## [20210428X1300-1305-(6')-Apertura-de-betca-spring-como-proyecto-en-VSC-(fallido)](20210428X1300-1305-(6')-Apertura-de-betca-spring-como-proyecto-en-VSC-(fallido))
-## [20210428X1310-1445 (1h35') Instalación de Project Manager for Java en VSC](20210428X1310-1445 (1h35') Instalación de Project Manager for Java en VSC)
+## [20210428X1310-1445 (1h35') Instalación de Project Manager for Java en VSC](20210428X1310-1445-(1h35')-Instalación-de-Project-Manager-for-Java-en-VSC)
 ## [20210428X1446-1448-(2')-Instalación-de-Maven-for-Java-en-VSC](20210428X1446-1448-(2')-Instalación-de-Maven-for-Java-en-VSC)
 ## [20210428X1450-1641-(1h51')-Apertura-de-betca-spring-como-proyecto-en-VSC](20210428X1450-1641-(1h51')-Apertura-de-betca-spring-como-proyecto-en-VSC)
 ## [20210428X1851-1857-(6')-Gestión-de-betca-spring-con-Maven-en-VSC](20210428X1851-1857-(6')-Gestión-de-betca-spring-con-Maven-en-VSC)
