@@ -1,0 +1,4 @@
+## 20210429J1116-1126 (10') Ejecución de betca-tpv-angular en modo desarrollo
+[[/UTN/20210429J/20210429J111621.png]]
+[[/UTN/20210429J/20210429J111666.png]]
+[[/UTN/20210429J/20210429J112678.png]]

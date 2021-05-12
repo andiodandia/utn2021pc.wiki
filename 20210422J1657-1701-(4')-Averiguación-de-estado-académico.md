@@ -1,0 +1,3 @@
+## 20210422J1657-1701 (4') Averiguación de estado académico
+[[/UTN/20210422J/20210422J165728.png]]
+[[/UTN/20210422J/20210422J170142.png]]
