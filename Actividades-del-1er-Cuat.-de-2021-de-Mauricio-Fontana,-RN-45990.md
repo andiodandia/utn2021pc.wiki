@@ -43,7 +43,7 @@
 [[20210504M1004-1325 (3h21') Creación de primeras páginas en wiki de Git]]<br />
 [[20210504M1328-1456 (1h28') Eliminación de apóstrofos en nombres de imágenes]]<br />
 [[20210504M1538-1547 (9') Creación de listas de nombres de imágenes sin apóstrofos]]<br />
-[[20210505X1020-1154 (1h34') Actualización con commit, pull y push]]<br />
+[[20210505X1020-1154 (1h34') Actualización con pull (a veces), add, commit y push]]<br />
 [[20210505X1156-1202,1241-1656 (4h21') Creación de entradas subsiguientes]]<br />
 [[20210505X1206-1224 (18') Uso de Paint para corregir imágenes]]<br />
 [[20210506J1000-1306 (3h6') Creación de entradas subsiguientes (segunda parte)]]<br />
