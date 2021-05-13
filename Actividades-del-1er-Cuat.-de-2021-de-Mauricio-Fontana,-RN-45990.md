@@ -47,7 +47,7 @@
 [[20210505X1156-1202,1241-1656 (4h21') Creación de entradas subsiguientes]]<br />
 [[20210505X1206-1224 (18') Uso de Paint para corregir imágenes]]<br />
 [[20210506J1000-1306 (3h6') Creación de entradas subsiguientes (segunda parte)]]<br />
-[20210506J1313-1401 (48') Cambio de nombre automatizado de *.* por *00.* (fallido)](20210506J1313-1401-(48')-Cambio-de-nombre-automatizado-de-^.^-por-^00.^-(fallido))<br />
+[20210506J1313-1401 (48') Cambio de nombre automatizado de \*.\* por \*00.\* (fallido)](20210506J1313-1401-(48')-Cambio-de-nombre-automatizado-de-^.^-por-^00.^-(fallido))<br />
 [[20210506J1403-1411 (7') Cambio de nombre por 10s antes de momento de creación]]<br />
 [[20210506J1414-1417 (3') Cambio de nombre por 20s antes de momento de creación]]<br />
 [[20210506J1417-1424 (7') Cambio de nombre por 0s antes de momento de creación]]<br />
