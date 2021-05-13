@@ -47,7 +47,7 @@
 [[20210505X1156-1202,1241-1656 (4h21') Creación de entradas subsiguientes]]<br />
 [[20210505X1206-1224 (18') Uso de Paint para corregir imágenes]]<br />
 [[20210506J1000-1306 (3h6') Creación de entradas subsiguientes (segunda parte)]]<br />
-[[20210506J1313-1401 (48') Cambio de nombre automatizado de +.por *00.(fallido)]]<br />(20210506J1313-1401-(48')-Cambio-de-nombre-automatizado-de-^.^-por-^00.^-(fallido))
+[20210506J1313-1401 (48') Cambio de nombre automatizado de *.* por *00.* (fallido)](20210506J1313-1401-(48')-Cambio-de-nombre-automatizado-de-^.^-por-^00.^-(fallido))<br />
 [[20210506J1403-1411 (7') Cambio de nombre por 10s antes de momento de creación]]<br />
 [[20210506J1414-1417 (3') Cambio de nombre por 20s antes de momento de creación]]<br />
 [[20210506J1417-1424 (7') Cambio de nombre por 0s antes de momento de creación]]<br />
@@ -57,8 +57,8 @@
 [[20210506J1745-1853 (1h8') Cambio de nombre por 20s antes de momento de creación (de nuevo)]]<br />
 [[20210506J1855-1927 (32') Cambio de nombre por 10s antes de momento de creación (de nuevo)]]<br />
 [[20210507V1022-1404 (3h42') Cambio de nombre añadiendo 10s antes de momento de creación]]<br />
-[[20210507V1410-1541 (1h31') Cambio de 00/01/02 por 10s antes de momento de creación]]<br />(20210507V1410-1541-(1h31')-Cambio-de-00´01´02-por-10s-antes-de-momento-de-creación)
-[[20210507V1550-1629 (39') Cambio de _/b/c por 10s antes de momento de creación]]<br />(20210507V1550-1629-(39')-Cambio-de-_´b´c-por-10s-antes-de-momento-de-creación)
+[20210507V1410-1541 (1h31') Cambio de 00/01/02 por 10s antes de momento de creación](20210507V1410-1541-(1h31')-Cambio-de-00´01´02-por-10s-antes-de-momento-de-creación)<br />
+[20210507V1550-1629 (39') Cambio de _/b/c por 10s antes de momento de creación](20210507V1550-1629-(39')-Cambio-de-_´b´c-por-10s-antes-de-momento-de-creación)<br />
 [[20210507V1715-1911 (1h56') Instalación y testeo de TinyTake (quedó descartado)]]<br />
 [[20210511M1143-1329 (2h46') Instalación y testeo de ShareX (funcionó mal)]]<br />
 [[20210511M1334-1339 (5') Instalación y testeo de Greenshot (es perfecto!!!)]]<br />
@@ -66,4 +66,4 @@
 [[20210511M1533-1536 (3') Realización de 'pull' para hacer todo desde repo local]]<br />
 [[20210511M1542-1616 (34') Creación de listas de nombres de imágenes con segundos]]<br />
 [[20210511M1643-1802 (1h19') Reemplazo de nombres sin apóstrofo por nombres con segundos]]<br />
-[[20210511M1813-1952 (1h39') Creación de entradas subsiguientes (tercera parte)]]<br />
+[[20210511M1813-1952 (1h39') Creación de entradas subsiguientes (tercera parte)]]
