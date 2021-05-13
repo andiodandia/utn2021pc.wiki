@@ -1,5 +1,5 @@
 # Actividades del Primer Cuatrimestre de 2021 de Mauricio Fontana, Rº Nº 45.990
-{{plainlist}}
+{{plainlist|
 * [[20210305V1348-1356,2026-2031 (13') Inscripción]]
 * [[20210305V2152,2314-2343 (29') Becas (fallido)]]
 * [[20210422J1253-1304,1953 (11') Wifi]]
@@ -68,4 +68,4 @@
 * [[20210511M1542-1616 (34') Creación de listas de nombres de imágenes con segundos]]
 * [[20210511M1643-1802 (1h19') Reemplazo de nombres sin apóstrofo por nombres con segundos]]
 * [[20210511M1813-1952 (1h39') Creación de entradas subsiguientes (tercera parte)]]
-{{endplainlist}}
+}}
