@@ -11,8 +11,7 @@
 [[20210423V1801-1910 (1h9') Instalación de betca-tpv-angular]] ([video](https://icedrive.net/0/d3uDKPGYAA))<br />
 [[20210423V1913-1955 (42') Instalación de WebStorm (innecesario y fallido)]] ([video](https://icedrive.net/0/b0LypIdtum))<br />
 [[20210423V1956-2008 (12') Apertura de betca-tpv-angular en VS]] ([video](https://icedrive.net/0/f7saQk3cwZ))<br />
-[[20210423V2010-2047 (37') Instalación de Angular de manera equivocada]] ([video](https://icedrive.net/0/6f8tXQDmLN))<br />
-[[20210423V2050-2055 (5') Instalación de Angular de la manera correcta]] ([video](https://icedrive.net/0/16AuQsEc95))<br />
+[[20210423V2010-2055 (45') Instalación de Angular (incorrecta y correctamente)]] ([video](https://icedrive.net/0/bcToExd35r))<br />
 [[20210423V2059-2105 (6') Ejecución de betca-tpv-angular en modo producción]] ([video](https://icedrive.net/0/deCAmFnmS8))<br />
 [[20210426L1653-1710 (13') Un par de verificaciones]] ([video](https://icedrive.net/0/44AHbAfc8K))<br />
 [[20210426L1717,20210427M1237-1454 (2h17') Instalación de MongoDB]] ([video](https://icedrive.net/0/9eZpRA2wUP))<br />
