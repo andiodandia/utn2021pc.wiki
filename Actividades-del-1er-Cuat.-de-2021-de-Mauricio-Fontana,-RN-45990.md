@@ -1,5 +1,5 @@
 # Actividades del Primer Cuatrimestre de 2021 de Mauricio Fontana, Rº Nº 45.990
-(se recomienda ver videos; hay que abrirlos y después maximizarlos para verlos bien)
+(se recomienda ver videos; hay que abrirlos y después maximizarlos para verlos bien)<br />
 [[20210305V1348-1356,2026-2031 (13') Inscripción]]
 ([video](https://icedrive.net/0/456CdC4S61))<br />
 [[20210305V2152,2314-2343 (29') Becas (fallido)]]<br />
