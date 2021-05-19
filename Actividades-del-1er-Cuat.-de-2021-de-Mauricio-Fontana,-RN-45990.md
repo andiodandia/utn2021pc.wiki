@@ -1,10 +1,9 @@
 # Actividades del Primer Cuatrimestre de 2021 de Mauricio Fontana, Rº Nº 45.990
 (se recomienda ver videos; hay que abrirlos y después maximizarlos para verlos bien)<br />
-[[20210305V1348-1356,2026-2031 (13') Inscripción]] ([video](https://icedrive.net/0/456CdC4S61))<br />
-[[20210305V2152,2314-2343 (29') Becas (fallido)]] ([video](https://icedrive.net/0/5aUqdbwMAy))<br />
+[[20210305V1348-1356,2026-2031,20210422J1657-1701 (17') Inscripción y averiguación de estado académico]] ([video](https://icedrive.net/0/baXgMOXTrD))<br />
+[[20210305V2152,20210313S2314-2343 (29') Becas (fallido)]] ([video](https://icedrive.net/0/5aUqdbwMAy))<br />
 [[20210422J1253-1304,1953 (11') Wifi]] ([video](https://icedrive.net/0/3bDFIsqLwC))<br />
 [[20210422J1312-1356 (44') Primeros pasos por campus virtual]] ([video](https://icedrive.net/0/6cvhN5t5jV))<br />
-[[20210422J1657-1701 (4') Averiguación de estado académico]] ([video](https://icedrive.net/0/5bv7YdFSUh))<br />
 [[20210422J1713-1812 (59') Instalación de Git]] ([video](https://icedrive.net/0/02n8f2XJX8))<br />
 [[20210422J2009-2111 (1h2') Instalación de Atom (innecesario)]] ([video](https://icedrive.net/0/35KIgkBj2P))<br />
 [[20210423V1306-1308,1646-1653 (9') Clonación de betca-tpv-angular]] ([video](https://icedrive.net/0/deNlQHYZeh))<br />
